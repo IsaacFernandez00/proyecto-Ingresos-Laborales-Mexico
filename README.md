@@ -6,6 +6,8 @@ Elaboro: Isaac Fernandez Navarrete
 
 ## Pregunta empírica
 
+**¿En qué medida se asocian los años adicionales de escolaridad con el ingreso laboral por hora de la población ocupada de 15 a 64 años en México durante el tercer trimestre de 2026?**
+
 ## Datos
 
 ## Modelo y Estimador
