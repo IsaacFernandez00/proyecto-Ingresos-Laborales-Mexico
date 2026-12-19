@@ -49,6 +49,21 @@ Función semi-logarítmica, estimada en logaritmos:
 
 ## Estrategia de identificación
 
+* **Naturaleza del estudio (Declaración explícita):**
+
+Este trabajo es de carácter **estrictamente descriptivo y asociacional**. Se declara explícitamente que no se busca realizar una afirmación de causalidad, evitando intencionalmente el uso de lenguaje causal (como "efecto causal", "impacto" o "causa") en todo el documento. 
+
+
+* **Supuesto de identificación (si se buscara interpretar causalmente):**
+
+Para otorgar una interpretación causal al coeficiente de escolaridad $\hat{\beta}_1$ estimado por Mínimos Cuadrados Ordinarios (MCO), se requeriría el supuesto de **exogeneidad condicional o independencia media del error** $E[u_i \\mid \\text{anios\\\_esc}\_i, \\text{exper}\_i, \\text{exper}\_i^2, \\text{hombre}\_i, \\mathbf{ent}\_i] =0$). Esto implicaría que, condicional a los controles incluidos, los años de escolaridad son asignados de forma exógena ("como si fuera aleatoria") respecto al ingreso laboral.
+
+* **Qué lo pondría en duda (Amenazas a la interpretación causal):**
+
+1. \*\*Sesgo por habilidad no observada (Variable omitida):\*\* Atributos no observados como la habilidad innata, la motivación individual, la persistencia y la calidad de la red socioeconómica familiar ($u\_i$) están positivamente correlacionados tanto con la escolaridad alcanzada como con los ingresos laborales. Al no incluirse en la encuesta sociodemográfica de la ENOE, MCO tiende a \*\*sesgar hacia arriba\*\* ($\\hat{\\beta}\_1 &gt; \\beta\_{\\text{causal}}$) la estimación del rendimiento de la educación.
+2. 2\. \*\*Sesgo de selección muestral (Heckman):\*\* Solo observamos ingresos para individuos que eligen trabajar y reportan ingresos y horas positivas (\`CLASE2 == 1\`). La decisión de participar en el mercado laboral no es aleatoria y depende del salario de reserva individual. 3\. \*\*Error de medición en la escolaridad:\*\* El autoreporte de los años de estudio en encuestas puede contener error de medición, lo cual introduciría un sesgo de atenuación hacia cero. \* \*\*Evidencia y alcance de la interpretación:\*\* Dado que los microdatos sociodemográficos de la ENOE no cuentan con un experimento natural ni con una variable instrumental excluida (como distancia a universidades o reformas de obligatoriedad escolar), los coeficientes se interpretan únicamente como \*\*diferencias en el ingreso promedio por hora esperado condicional al nivel educativo\*\*, ofreciendo una caracterización descriptiva rigurosa del mercado de trabajo mexicano.
+
+
 ## Resultados principales
 
 ## Verificación
