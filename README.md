@@ -26,7 +26,7 @@ Elaboro: Isaac Fernandez Navarrete
 | `ln_ing_x_hrs` | Logaritmo natural del ingreso por hora $(\ln(Y))$ | Logaritmo de pesos por hora | 
 | `anios_esc` | Años de escolaridad acumulados y aprobados | Años de estudio (0 a 22) | 
 | `eda` | Edad de la persona | Años cumplidos (15 a 64) | 
-| `exper` | Experiencia laboral potencial | Años $(\max(0, \text{eda} - \text{anios\\_esc} - 6))$ | 
+| `exper` | Experiencia laboral potencial | Años = $(\max(0, \text{eda} - \text{anios\\_esc} - 6))$ | 
 | `exper2` | Experiencia potencial al cuadrado | $\text{Años}^2$ | 
 | `hombre` | Sexo de la persona | Variable dicotómica ($1 = \text{Hombre}, 0 = \text{Mujer}$) | 
 | `ent` | Entidad federativa de residencia | Código geográfico oficial (1 a 32) | 
@@ -60,8 +60,15 @@ Para otorgar una interpretación causal al coeficiente de escolaridad $\hat{\bet
 
 * **Qué lo pondría en duda (Amenazas a la interpretación causal):**
 
-1. \*\*Sesgo por habilidad no observada (Variable omitida):\*\* Atributos no observados como la habilidad innata, la motivación individual, la persistencia y la calidad de la red socioeconómica familiar ($u\_i$) están positivamente correlacionados tanto con la escolaridad alcanzada como con los ingresos laborales. Al no incluirse en la encuesta sociodemográfica de la ENOE, MCO tiende a \*\*sesgar hacia arriba\*\* ($\\hat{\\beta}\_1 &gt; \\beta\_{\\text{causal}}$) la estimación del rendimiento de la educación.
-2. 2\. \*\*Sesgo de selección muestral (Heckman):\*\* Solo observamos ingresos para individuos que eligen trabajar y reportan ingresos y horas positivas (\`CLASE2 == 1\`). La decisión de participar en el mercado laboral no es aleatoria y depende del salario de reserva individual. 3\. \*\*Error de medición en la escolaridad:\*\* El autoreporte de los años de estudio en encuestas puede contener error de medición, lo cual introduciría un sesgo de atenuación hacia cero. \* \*\*Evidencia y alcance de la interpretación:\*\* Dado que los microdatos sociodemográficos de la ENOE no cuentan con un experimento natural ni con una variable instrumental excluida (como distancia a universidades o reformas de obligatoriedad escolar), los coeficientes se interpretan únicamente como \*\*diferencias en el ingreso promedio por hora esperado condicional al nivel educativo\*\*, ofreciendo una caracterización descriptiva rigurosa del mercado de trabajo mexicano.
+1. **Sesgo por habilidad no observada (Variable omitida):** Atributos no observados como la habilidad innata, la motivación individual, la persistencia y la calidad de la red socioeconómica familiar ($u\_i$) están positivamente correlacionados tanto con la escolaridad alcanzada como con los ingresos laborales. Al no incluirse en la encuesta sociodemográfica de la ENOE, MCO tiende a **sesgar hacia arriba** ($\hat{\beta}\_1 &gt; \beta\_{\text{causal}}$) la estimación del rendimiento de la educación.
+
+2. **Sesgo de selección muestral:** Solo observamos ingresos para individuos que eligen trabajar y reportan ingresos y horas positivas (`CLASE2 == 1`). La decisión de participar en el mercado laboral no es aleatoria y depende del salario de reserva individual.
+
+3. **Error de medición en la escolaridad:** El autoreporte de los años de estudio en encuestas puede contener error de medición, lo cual introduciría un sesgo de atenuación hacia cero.
+
+* **Evidencia y alcance de la interpretación:**
+
+Dado que los microdatos sociodemográficos de la ENOE no cuentan con un experimento natural ni con una variable instrumental excluida (como distancia a universidades o reformas de obligatoriedad escolar), los coeficientes se interpretan únicamente como **diferencias en el ingreso promedio por hora esperado condicional al nivel educativo**, ofreciendo una caracterización descriptiva rigurosa del mercado de trabajo mexicano.
 
 
 ## Resultados principales
