@@ -73,6 +73,15 @@ Dado que los microdatos sociodemográficos de la ENOE no cuentan con un experime
 
 ## Resultados principales
 
+A continuación se presentan las tres afirmaciones empíricas fundamentales derivadas del modelo econométrico, expresadas con su magnitud traducida en porcentaje exacto, sus unidades de medida y su margen de error (Intervalo de confianza al 95%): 
+
+1. **Rendimiento de la Educación:** Cada año adicional de escolaridad formal aprobada se asocia condicionalmente con un incremento promedio del **2.55%** en el ingreso laboral por hora (IC 95%: **2.36% a 2.73%**, $\hat{\beta}\_1 = 0.025141$, error estándar robusto = $0.000926$, $p-value &lt; 0.001$). 
+
+2. **Brecha de Ingresos por Género:** Manteniendo constantes los años de escolaridad, la experiencia laboral y la entidad federativa de residencia, los hombres perciben en promedio un ingreso laboral por hora **8.58%** superior en comparación con las mujeres (IC 95%: **7.75% a 9.41%**, $\hat{\beta}\_4 = 0.082304$, error estándar robusto = $0.003890$, $p-value &lt; 0.001$). 
+
+3. **Trayectoria de la Experiencia Laboral (Concava):** La experiencia laboral potencial muestra rendimientos marginales decrecientes significativos. Un año adicional de experiencia inicial incrementa el ingreso por hora en un **2.22%** (IC 95%: **2.12% a 2.31%**, $\hat{\beta}\_2 = 0.021919$), pero decrece a una tasa marginal acumulada de **-0.04%** por año al cuadrado (IC 95%: **-0.04% a -0.04%**, $\hat{\beta}\_3 = -0.000425$, $p-value &lt; 0.001$), confirmando la concavidad de la ecuación salarial en el ciclo de vida.
+
+
 ## Verificación
 
 ## Cómo reproducir
