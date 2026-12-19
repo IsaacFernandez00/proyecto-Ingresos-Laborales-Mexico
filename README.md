@@ -23,7 +23,7 @@ Elaboro: Isaac Fernandez Navarrete
 | Variable | Significado | Unidades |
 | :--- | :---: | ---: |
 | `ing\_x\_hrs` | Ingreso laboral por hora | Pesos mexicanos por hora ($/hr) | 
-| `ln\_ing\_x\_hrs` | Logaritmo natural del ingreso por hora ($\ln(Y)$) | Logaritmo de pesos por hora | 
+| `ln\_ing\_x\_hrs` | Logaritmo natural del ingreso por hora $\ln(Y)$ | Logaritmo de pesos por hora | 
 | `anios\_esc` | Años de escolaridad acumulados y aprobados | Años de estudio (0 a 22) | 
 | `eda` | Edad de la persona | Años cumplidos (15 a 64) | 
 | `exper` | Experiencia laboral potencial | Años ($\max(0, \text{eda} - \text{anios\_esc} - 6)$) | 
@@ -38,9 +38,9 @@ Elaboro: Isaac Fernandez Navarrete
 
 ## Modelo y Estimador
 
-Función semi-logarítmica, estimada en logaritmos:\ 
+Función semi-logarítmica, estimada en logaritmos: 
 
-```text ln(ing_x_hrs) = b0 + b1·anios\_esc + b2·exper + b3·exper2 + b4·hombre + sum(gamma_k·ent_k) + u ```
+```ln(ing_x_hrs) = b0 + b1·anios\_esc + b2·exper + b3·exper2 + b4·hombre + sum(gamma_k·ent_k) + u ```
 
 * **Estimador:** MCO.
 * **Linealidad:** El modelo es lineal en los parámetros, no en las variables. Esta distinción está en el capítulo 1 de las notas y es la razón por la que MCO aplica.
