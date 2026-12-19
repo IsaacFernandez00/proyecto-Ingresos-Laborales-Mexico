@@ -38,12 +38,13 @@ Elaboro: Isaac Fernandez Navarrete
 
 ## Modelo y Estimador
 
-Función semi-logarítmica, estimada en logaritmos: 
-```text ln(ing\_x\_hrs) = b0 + b1·anios\_esc + b2·exper + b3·exper2 + b4·hombre + sum(gamma\_k·ent\_k) + u ```
+Función semi-logarítmica, estimada en logaritmos:\ 
+
+```text ln(ing_x_hrs) = b0 + b1·anios\_esc + b2·exper + b3·exper2 + b4·hombre + sum(gamma_k·ent_k) + u ```
 
 * **Estimador:** MCO.
 * **Linealidad:** El modelo es lineal en los parámetros, no en las variables. Esta distinción está en el capítulo 1 de las notas y es la razón por la que MCO aplica.
-* **Errores estándar:** Robustos ante heterocedasticidad (Huber-White / HC1) y agrupados por entidad federativa (`ent`), dada la estructura de corte transversal de la ENOE con posible correlación intra-estatal.
+* **Errores estándar:** Robustos ante heterocedasticidad y agrupados por entidad federativa (`ent`), dada la estructura de corte transversal de la ENOE con posible correlación intra-estatal.
 
 
 ## Estrategia de identificación
