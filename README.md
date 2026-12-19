@@ -26,7 +26,7 @@ Elaboro: Isaac Fernandez Navarrete
 | `ln_ing_x_hrs` | Logaritmo natural del ingreso por hora $(\ln(Y))$ | Logaritmo de pesos por hora | 
 | `anios_esc` | Años de escolaridad acumulados y aprobados | Años de estudio (0 a 22) | 
 | `eda` | Edad de la persona | Años cumplidos (15 a 64) | 
-| `exper` | Experiencia laboral potencial | Años $(\max(0, \text{eda} - \text{anios-esc} - 6))$ | 
+| `exper` | Experiencia laboral potencial | Años $(\max(0, \text{eda} - \text{anios\{_}esc} - 6))$ | 
 | `exper2` | Experiencia potencial al cuadrado | $\text{Años}^2$ | 
 | `hombre` | Sexo de la persona | Variable dicotómica ($1 = \text{Hombre}, 0 = \text{Mujer}$) | 
 | `ent` | Entidad federativa de residencia | Código geográfico oficial (1 a 32) | 
