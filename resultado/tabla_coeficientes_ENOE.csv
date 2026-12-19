@@ -1,0 +1,5 @@
+﻿Variable,Coeficiente_beta,Error_estandar_robusto,p_value,Efecto_neto,IC_95
+Escolaridad (años),0.025141,0.000926,2.2023e-162,2.55%,"[2.36%, 2.73%]"
+Género (hombre vs. mujer),0.082304,0.00389,2.3464e-99,8.58%,"[7.75%, 9.41%]"
+Experiencia laboral,0.021919,0.000493,0.0000e+00,2.22%,"[2.12%, 2.31%]"
+Experiencia laboral cuadrática,-0.000425,1.1e-05,0.0000e+00,-0.04%,"[-0.04%, -0.04%]"
