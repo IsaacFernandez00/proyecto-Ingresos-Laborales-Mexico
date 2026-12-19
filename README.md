@@ -12,7 +12,7 @@ Elaboro: Isaac Fernandez Navarrete
 
 | Campo | Descripción |
 | :--- | ---: |
-| Fuente | Microdatos de la **Encuesta Nacional de Ocupación y Empleo (ENOE - INEGI)**. Muestreo probabilístico, bietápico, estratificado y por conglomerados. **Recorte de muestra:** Población económicamente activa ocupada (`CLASE2 == 1`), de 15 a 64 años cumplidos (`15 &lt;= EDA &lt;= 64`), con reporte de ingreso por hora positivo y válido (`0 &lt; ING\_X\_HRS &lt; 999900`) y escolaridad reportada (`ANIOS\_ESC &lt;= 25`)  |
+| Fuente | Microdatos de la **Encuesta Nacional de Ocupación y Empleo (ENOE - INEGI)**. Muestreo probabilístico, bietápico, estratificado y por conglomerados. **Recorte de muestra:** Población económicamente activa ocupada (`CLASE2 == 1`), de 15 a 64 años cumplidos (`15 &lt;= EDA &lt;= 64`), con reporte de ingreso por hora positivo y válido (`0 &lt; ING_X_HRS &lt; 999900`) y escolaridad reportada (`ANIOS_ESC &lt;= 25`)  |
 | Archivo | .../datos/ENOE\_SDEMT326.csv  |
 | Formato | CSV (.csv); se lee con pandas.read\_csv  |
 | Unidad de Observación | Persona individual residente en México que forma parte de la población ocupada, México  |
@@ -83,6 +83,22 @@ A continuación se presentan las tres afirmaciones empíricas fundamentales deri
 
 
 ## Verificación
+
+De las tres alternativas de comprobación metodológica establecidas en el manual (`04_Verificar_resultados`), se aplico la **Doble implementación independiente que debe coincidir exactamente**: 
+
+* **Implementaciones comparadas:** 
+
+1. **Implementación A (Vía Librería de Alto Nivel):** Estimación econométrica mediante `statsmodels.formula.api.ols` especificando la matriz de covarianza robusta ante heterocedasticidad de Huber-White (`HC1`). 
+
+2. **Implementación B (Vía Álgebra Matricial Directa en `numpy`):** Cálculo explícito del estimador desde sus ecuaciones matriciales fundamentales: $$\hat{\beta} = (X^T X)^{-1} X^T Y, \quad \text{Var}(\hat{\beta})\_{\text{HC1}} = (X^T X)^{-1} \left( \sum\_{i=1}^N e\_i^2 x\_i x\_i^T \right) (X^T X)^{-1} \times \left(\frac{N}{N-K}\right)$$ 
+
+* **Resultado numérico y tolerancia:** 
+
+* Coeficiente de escolaridad ($\hat{\beta}\_1$) en Statsmodels: **0.02514085** 
+* Coeficiente de escolaridad ($\hat{\beta}\_1$) en Álgebra Matricial Numpy: **0.02514085** 
+* Discrepancia absoluta obtenida: **$5.40 \times 10^{-15}$** 
+
+* **Conclusión:** La coincidencia es matemática y numéricamente exacta (muy por debajo de la tolerancia exigida de $10^{-6}$), garantizando que los resultados presentados no son fruto de errores de sintaxis o artefactos del software.
 
 ## Cómo reproducir
 
