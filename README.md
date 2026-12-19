@@ -142,9 +142,35 @@ De las tres alternativas de comprobación metodológica establecidas en el manua
 
 ## Declaración del uso de inteligencia artificial
 
-\## 1\. Desglose del Uso de Herramientas de Inteligencia Artificial En cumplimiento con los lineamientos de reproducibilidad y transparencia académica del curso (\`05\_Reproducibilidad\` / \`declaracion\_ia.md\`), se detalla a continuación el uso específico de las herramientas de Inteligencia Artificial (Gemini Notebook / Asistente de IA) en cada una de las actividades del proyecto: | Criterio | Uso de IA | Descripción Detallada del Alcance | | :--- | :---: | :--- | | \*\*Escribir código\*\* | \*\*SÍ\*\* | Asistencia en la sintaxis de Python 3 (\`estimacion\_modelo.py\`), automatización de la descarga remota de datos desde GitHub para Google Colab, construcción de variables Mincerianas (\`ln\_ing\_x\_hrs\`, \`exper\`, \`exper2\`, \`hombre\`), y programación de la fórmula matricial de MCO en \`numpy\` ($\\hat{\\beta} = (X^T X)^{-1} X^T Y$). | | \*\*Depurar código\*\* | \*\*SÍ\*\* | Corrección de advertencias de memoria al leer microdatos pesados de la ENOE en \`pandas\`, depuración de la matriz de varianzas-covarianzas robusta ante heterocedasticidad ($V\_{\\text{HC1}}$) en \`numpy\`, y validación de tipos de datos al aplicar filtros muestrales. | | \*\*Redactar texto\*\* | \*\*SÍ\*\* | Estructuración en sintaxis Markdown de los archivos de entrega (\`README.md\`, \`01\_especificacion.md\`, \`lista\_de\_verificacion.md\`), formato de las tablas de datos y redacción estilizada de la estrategia de identificación y los resultados empíricos. | | \*\*Buscar referencias\*\* | \*\*NINGUNA\*\* | \*\*No se utilizó la IA para la búsqueda o recuperación de fuentes bibliográficas.\*\* Todas las citas, marcos teóricos y fundamentos de las ecuaciones salariales derivan exclusivamente de la bibliografía oficial del curso. |
+### Declaración de uso de herramientas de inteligencia artificial
 
-\## 2\. Confirmación Explícita de Fuentes y Resultados 1\. \*\*Verificación de Referencias Bibliográficas:\*\* Confirmamos que \*\*todas y cada una de las referencias bibliográficas fueron verificadas contra la fuente real\*\*. Las citas a la especificación semi-logarítmica (Sección 1.6.1, págs. 22–23; Cuadro 11.1, pág. 275 de las \*Notas de Econometría UNAM\*) y el modelo salarial de referencia (Sección A4 del \*Manual del Proyecto Final\*) fueron comprobadas directamente en los documentos físicos/PDF originales del curso. 2\. \*\*Cero Datos o Cifras Generadas por IA:\*\* Confirmamos categóricamente que \*\*ningún resultado numérico, coeficiente ($\\hat{\\beta}$), error estándar robusto (HC1), intervalo de confianza o estadística descriptiva proviene de un modelo generativo de lenguaje\*\*. El 100% de las cifras reportadas en el trabajo son el resultado directo de la ejecución del script de Python sobre la base de datos real sociodemográfica de la ENOE (\`ENOE\_SDEMT326.csv\`) publicada por el INEGI.
+1. Desglose del uso de herramientas de inteligencia artificial
+
+En cumplimiento de los lineamientos de reproducibilidad y transparencia académica establecidos en el curso (carpeta `05_Reproducibilidad` y archivo `declaracion_ia.md`), se presenta el desglose del uso de herramientas de inteligencia artificial (Gemini Notebook y asistente de IA) durante las distintas etapas de desarrollo del proyecto.
+
+| Criterio | Uso de IA | Descripción del uso |
+|:---|:---:|:---|
+| **Escritura de código** | **Sí** | Se utilizó como herramienta de apoyo para la elaboración y estructuración del código en Python 3 (`estimacion_modelo.py`). La asistencia incluyó la automatización de la descarga de datos desde GitHub para su procesamiento en Google Colab, la construcción de variables derivadas del modelo de Mincer (`ln_ing_x_hrs`, `exper`, `exper2` y `hombre`), así como la implementación de la estimación de Mínimos Cuadrados Ordinarios (MCO) mediante álgebra matricial utilizando NumPy. |
+| **Depuración de código** | **Sí** | Se recurrió a la asistencia de inteligencia artificial para identificar y corregir problemas relacionados con la lectura y el procesamiento de los microdatos de la ENOE mediante Pandas, la implementación de la matriz de varianzas y covarianzas robusta ante heterocedasticidad (HC1) en NumPy y la validación de los tipos de datos durante la aplicación de los criterios de selección muestral. |
+| **Redacción de texto** | **Sí** | Se utilizó como apoyo para organizar y estructurar la documentación del proyecto mediante Markdown, particularmente en los archivos `README.md`, `01_especificacion.md` y `lista_de_verificacion.md`. Asimismo, se empleó para mejorar la presentación de las tablas de resultados y la redacción de los apartados correspondientes a la estrategia de identificación y la interpretación de los resultados empíricos. |
+| **Búsqueda de referencias bibliográficas** | **No** | No se utilizaron herramientas de inteligencia artificial para localizar, recuperar o seleccionar fuentes bibliográficas. Las referencias, los fundamentos teóricos y las especificaciones de los modelos econométricos se obtuvieron exclusivamente de la bibliografía oficial proporcionada en el curso. |
+
+2. Confirmación de fuentes de información y resultados
+
+### 2.1. Verificación de las referencias bibliográficas
+
+Se verificaron las referencias bibliográficas utilizadas en el proyecto directamente en los documentos originales proporcionados como material de consulta del curso. En particular, se revisaron las referencias correspondientes a la especificación semilogarítmica (Sección 1.6.1, páginas 22–23, y Cuadro 11.1, página 275, de las *Notas de Econometría UNAM*), así como el modelo salarial de referencia presentado en la Sección A4 del *Manual del Proyecto Final*.
+
+Esta revisión tuvo como propósito comprobar la correspondencia entre las citas incluidas en el trabajo y las fuentes bibliográficas originales, garantizando la trazabilidad de los fundamentos teóricos y metodológicos empleados.
+
+### 2.2. Procedencia y verificación de los resultados numéricos
+
+Se hace constar que los resultados numéricos presentados en el proyecto no fueron generados mediante herramientas de inteligencia artificial. Los coeficientes estimados (\(\hat{\beta}\)), los errores estándar robustos con corrección HC1, los intervalos de confianza y las estadísticas descriptivas se obtuvieron directamente mediante la ejecución de los procedimientos econométricos implementados en Python.
+
+Para ello, se utilizó la base de datos sociodemográfica `ENOE_SDEMT326.csv`, publicada por el Instituto Nacional de Estadística y Geografía (INEGI). En consecuencia, las cifras reportadas corresponden a los resultados del procesamiento de los datos originales y de la ejecución del código desarrollado para el proyecto.
+
+La inteligencia artificial se empleó exclusivamente como herramienta de apoyo técnico y de redacción, sin sustituir la ejecución de los procedimientos estadísticos ni la obtención de los resultados empíricos.
+
 
 ## Contribuciones
 
