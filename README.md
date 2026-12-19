@@ -178,4 +178,38 @@ La inteligencia artificial se empleó exclusivamente como herramienta de apoyo t
 
 ## Referencias
 
-1. \*\*INEGI (2025/2026).\*\* \*Encuesta Nacional de Ocupación y Empleo (ENOE), Cuestionario Sociodemográfico (\`SDEMT326\`)\*. Instituto Nacional de Estadística y Geografía, México [1-3]. \*Disponible en:\* [https://www.inegi.org.mx/programas/enoe/15ymas/](https://www.inegi.org.mx/programas/enoe/15ymas/) [1]. 2\. \*\*Hernández, B. (2026).\*\* \*Notas de Econometría\*. Facultad de Ciencias, Universidad Nacional Autónoma de México (UNAM). \* \*\*Sección 1.1 (pág. 4):\*\* Especificación inicial de regresión en logaritmos del salario [4]. \* \*\*Sección 1.6.1 (págs. 22–23):\*\* Deducción matemática formal de modelos log-lineales ($\\ln(y) = a + bx$) [5]. \* \*\*Sección 2.4 y Cuadro 2.1 (págs. 67–68):\*\* Tratamiento de variables categóricas (dummies) y exclusión de la categoría base [6, 7]. \* \*\*Sección 11.1 y Cuadro 11.1 (págs. 275–276):\*\* Formas funcionales exponenciales en ecuaciones salariales. 3\. \*\*Hernández, B. (2026).\*\* \*Manual de Práctica del Proyecto Final\*. Econometría I, Facultad de Ciencias, UNAM. \* \*\*Sección A4 (págs. de referencia):\*\* Ecuación salarial Minceriana $\\ln(\\text{salario}\_i) = \\beta\_0 + \\beta\_1 \\text{escolaridad}\_i + \\beta\_2 \\text{experiencia}\_i + \\beta\_3 \\text{experiencia}\_i^2 + u\_i$ y reglas de reproducibilidad (\`05\_Reproducibilidad\`) [8, 9]. 4\. \*\*Mincer, J. (1974).\*\* \*Schooling, Experience, and Earnings\*. National Bureau of Economic Research (NBER), Columbia University Press. (Referencia canónica teórica sobre el rendimiento de la educación y el perfil cóncavo de la experiencia) [9, 10].
+
+# Referencias bibliográficas
+
+## 1. Fuentes de información estadística
+
+1. **INEGI (2025/2026).** *Encuesta Nacional de Ocupación y Empleo (ENOE), Cuestionario Sociodemográfico (`SDEMT326`)*. Instituto Nacional de Estadística y Geografía, México [1–3].
+
+   **Disponible en:**  
+   https://www.inegi.org.mx/programas/enoe/15ymas/
+
+## 2. Bibliografía y fundamentos econométricos
+
+2. **Hernández, B. (2026).** *Notas de Econometría*. Facultad de Ciencias, Universidad Nacional Autónoma de México (UNAM).
+
+   - **Sección 1.1 (pág. 4):** Especificación inicial de regresión en logaritmos del salario [4].
+   - **Sección 1.6.1 (págs. 22–23):** Deducción matemática formal de modelos log-lineales (`ln(y) = a + bx`) [5].
+   - **Sección 2.4 y Cuadro 2.1 (págs. 67–68):** Tratamiento de variables categóricas (*dummies*) y exclusión de la categoría base [6, 7].
+   - **Sección 11.1 y Cuadro 11.1 (págs. 275–276):** Formas funcionales exponenciales en ecuaciones salariales.
+
+3. **Hernández, B. (2026).** *Manual de Práctica del Proyecto Final*. Econometría I, Facultad de Ciencias, UNAM.
+
+   - **Sección A4:** Ecuación salarial minceriana:
+
+     \[
+     \ln(salario_i) = \beta_0 + \beta_1 escolaridad_i
+     + \beta_2 experiencia_i
+     + \beta_3 experiencia_i^2 + u_i
+     \]
+
+   - **Lineamientos de reproducibilidad:** Indicaciones y criterios establecidos en la carpeta `05_Reproducibilidad` [8, 9].
+
+4. **Mincer, J. (1974).** *Schooling, Experience, and Earnings*. National Bureau of Economic Research (NBER), Columbia University Press.
+
+   Referencia teórica fundamental para el análisis de los rendimientos de la educación y la relación cóncava entre experiencia laboral e ingresos [9, 10].
+
