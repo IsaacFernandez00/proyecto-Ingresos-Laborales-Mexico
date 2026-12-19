@@ -12,7 +12,7 @@ Elaboro: Isaac Fernandez Navarrete
 
 | Campo | Descripción |
 | :--- | ---: |
-| Fuente | Microdatos de la **Encuesta Nacional de Ocupación y Empleo (ENOE - INEGI)**. Muestreo probabilístico, bietápico, estratificado y por conglomerados. **Recorte de muestra:** Población económicamente activa ocupada (`CLASE2 == 1`), de 15 a 64 años cumplidos (`15 &lt;= EDA &lt;= 64`), con reporte de ingreso por hora positivo y válido (`0 &lt; ING_X_HRS &lt; 999900`) y escolaridad reportada (`ANIOS_ESC &lt;= 25`)  |
+| Fuente | Microdatos de la **Encuesta Nacional de Ocupación y Empleo (ENOE - INEGI)**. Muestreo probabilístico, bietápico, estratificado y por conglomerados. **Recorte de muestra:** Población económicamente activa ocupada (`CLASE2 == 1`), de 15 a 64 años cumplidos ($`15 &lt;= EDA &lt;= 64`$), con reporte de ingreso por hora positivo y válido (`0 &lt; ING_X_HRS &lt; 999900`) y escolaridad reportada (`ANIOS_ESC &lt;= 25`)  |
 | Archivo | .../datos/ENOE\_SDEMT326.csv  |
 | Formato | CSV (.csv); se lee con pandas.read\_csv  |
 | Unidad de Observación | Persona individual residente en México que forma parte de la población ocupada, México  |
@@ -102,7 +102,47 @@ De las tres alternativas de comprobación metodológica establecidas en el manua
 
 ## Cómo reproducir
 
+####  A. Estructura y Orden del Repositorio 
+
+* [x] **Carpetas estándar creadas:** El repositorio cuenta con las tres carpetas requeridas (`codigo/`, `datos/` y `resultado/`).
+
+* [x] **Sin archivos sueltos:** El notebook de google colab esta en `codigo/`, los CSV en `datos/` y los reportes de salida en `resultado/`.
+
+* [x] **Portada en `README.md`:** Incluye pregunta empírica, ficha, datos, modelo, estrategia, resultados, verificación y pasos de reproducción.
+
+
+#### B. Código y Entorno de Ejecución 
+
+* [x] **Ejecución fluida en Colab / Python 3:** El codigo `estimacion_modelo.py` se ejecuta sin errores de sintaxis.
+  
+* [x] **Dependencias fijas (`requirements.txt`):** Se entregan versiones usadas de `pandas`, `numpy`, `statsmodels` y `matplotlib`.
+
+* [x] **Ausencia de rutas absolutas locales:** Se eliminaron referencias tipo `C:/Users/...`. El código descarga los datos vía URL pública de GitHub
+
+
+#### C. Datos y Descarga 
+
+* [x] **Carga transparente:** Descarga automática desde la carpeta `datos/` del repositorio público en GitHub.
+  
+* [x] **Ficha y Diccionario de Variables:** Todas las variables de la ENOE (`SDEMT326`) y las transformaciones  están documentadas con sus unidades.
+
+#### D. Resultados e Identificación Econométrica 
+
+* [x] **Generación automática de salidas:** Los resultados de la regresión y la comprobación se exportan a `resultado/tabla_regresion.txt` y `resultado/verificacion_resultados.txt`.
+
+* [x] **Verificación independiente:** Doble implementación verificada (Statsmodels y Álgebra Matricial-Numpy) con coincidencia de \\\(5.40 \\\times 10^{-15}\\\).
+
+* [x] **Declaración del carácter del estudio:** Se explicita que el trabajo es **descriptivo / asociacional**, eliminando cualquier término de causalidad directa.
+
+#### E. Declaración de IA y Verificación Bibliográfica 
+
+* [x] **Transparencia en el uso de IA:** Archivo `declaracion_ia.md` redactado especificando los alcances de la asistencia recibida.
+
+* [x] **Citas verificadas:** Todas las referencias bibliográficas fueron cotejadas contra las páginas originales de las *Notas de Econometría (UNAM)* y el *Manual de Práctica del Proyecto Final*.
+
 ## Declaración del uso de inteligencia artificial
+
+
 
 ## Contribuciones
 
