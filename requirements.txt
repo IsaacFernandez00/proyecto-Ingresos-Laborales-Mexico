@@ -1,10 +1,5 @@
-numpy==1.26.4
-pandas==2.2.2
-matplotlib==3.8.4
-
-
 Python==3.10.12
 Pandas==2.0.3
 NumPy==1.25.2
 Statsmodels==0.14.2
-urllib.request==Biblioteca estándar de Python
+urllib.request==Biblioteca_estándar_de_Python
