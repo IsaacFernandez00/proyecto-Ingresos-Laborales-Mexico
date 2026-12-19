@@ -2,4 +2,4 @@ Python==3.10.12
 Pandas==2.0.3
 NumPy==1.25.2
 Statsmodels==0.14.2
-urllib.request==Biblioteca_estándar_de_Python
+urllib.request==Biblioteca_estandar_de_Python
