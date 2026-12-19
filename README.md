@@ -13,6 +13,21 @@ Elaboro: Isaac Fernandez Navarrete
 | Col 1 | Col 2 |
 | :--- | ---: |
 | Fuente | "descripcion"  |
+| Archivo | "descripcion"  |
+| Formato | "descripcion"  |
+| Unidad de Observación | "descripcion"  |
+| N | "descripcion"  |
+| Periodo | "descripcion"  |
+
+
+| Variable | Significado | Unidades |
+| :--- | :---: | ---: |
+| Fuente | "descripcion"  | |
+| Archivo | "descripcion"  | |
+| Formato | "descripcion"  | |
+| Unidad de Observación | "descripcion"  | |
+| N | "descripcion"  | |
+| Periodo | "descripcion"  | |
 
 
 
