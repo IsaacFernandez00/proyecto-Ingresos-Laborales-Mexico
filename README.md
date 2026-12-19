@@ -13,26 +13,26 @@ Elaboro: Isaac Fernandez Navarrete
 | Campo | Descripción |
 | :--- | ---: |
 | Fuente | Microdatos de la **Encuesta Nacional de Ocupación y Empleo (ENOE - INEGI)**. Muestreo probabilístico, bietápico, estratificado y por conglomerados. **Recorte de muestra:** Población económicamente activa ocupada (`CLASE2 == 1`), de 15 a 64 años cumplidos (`15 &lt;= EDA &lt;= 64`), con reporte de ingreso por hora positivo y válido (`0 &lt; ING\_X\_HRS &lt; 999900`) y escolaridad reportada (`ANIOS\_ESC &lt;= 25`)  |
-| Archivo | \`datos/ENOE\_SDEMT326.csv\`  |
-| Formato | CSV (\`.csv\`); se lee con \`pandas.read\_csv\`  |
+| Archivo | .../datos/ENOE\_SDEMT326.csv  |
+| Formato | CSV (.csv); se lee con pandas.read\_csv  |
 | Unidad de Observación | Persona individual residente en México que forma parte de la población ocupada, México  |
-| N | \~5,000 (Muestra analítica procesada tras filtros)  |
+| N | ~5,000 (Muestra analítica procesada tras filtros)  |
 | Periodo | Tercer Trimestre 2026  |
 
 
 | Variable | Significado | Unidades |
 | :--- | :---: | ---: |
-| \`ing\_x\_hrs\` | Ingreso laboral por hora | Pesos mexicanos por hora ($/hr) | 
-| \`ln\_ing\_x\_hrs\` | Logaritmo natural del ingreso por hora ($\\ln(Y)$) | Logaritmo de pesos por hora | 
-| \`anios\_esc\` | Años de escolaridad acumulados y aprobados | Años de estudio (0 a 22) | 
-| \`eda\` | Edad de la persona | Años cumplidos (15 a 64) | 
-| \`exper\` | Experiencia laboral potencial | Años ($\\max(0, \\text{eda} - \\text{anios\\\_esc} - 6)$) | 
-| \`exper2\` | Experiencia potencial al cuadrado | $\\text{Años}^2$ | 
-| \`hombre\` | Sexo de la persona | Variable dicotómica ($1 = \\text{Hombre}, 0 = \\text{Mujer}$) | 
-| \`ent\` | Entidad federativa de residencia | Código geográfico oficial (1 a 32) | 
-| \`ingocup\` | Ingreso mensual por trabajo principal | Pesos mexicanos al mes ($/mes) | 
-| \`hrsocup\` | Horas trabajadas a la semana | Horas semanales (hrs/sem) | 
-| \`clase2\` | Condición de ocupación | Categoría ($1 = \\text{Población Ocupada}$) |
+| `ing\_x\_hrs` | Ingreso laboral por hora | Pesos mexicanos por hora ($/hr) | 
+| `ln\_ing\_x\_hrs` | Logaritmo natural del ingreso por hora ($\ln(Y)$) | Logaritmo de pesos por hora | 
+| `anios\_esc` | Años de escolaridad acumulados y aprobados | Años de estudio (0 a 22) | 
+| `eda` | Edad de la persona | Años cumplidos (15 a 64) | 
+| `exper` | Experiencia laboral potencial | Años ($\max(0, \text{eda} - \text{anios\_esc} - 6)$) | 
+| `exper2` | Experiencia potencial al cuadrado | $\text{Años}^2$ | 
+| `hombre` | Sexo de la persona | Variable dicotómica ($1 = \text{Hombre}, 0 = \text{Mujer}$) | 
+| `ent` | Entidad federativa de residencia | Código geográfico oficial (1 a 32) | 
+| `ingocup` | Ingreso mensual por trabajo principal | Pesos mexicanos al mes ($/mes) | 
+| `hrsocup` | Horas trabajadas a la semana | Horas semanales (hrs/sem) | 
+| `clase2` | Condición de ocupación | Categoría ($1 = \text{Población Ocupada}$) |
 
 
 
