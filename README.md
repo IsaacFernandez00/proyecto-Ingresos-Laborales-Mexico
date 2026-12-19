@@ -11,7 +11,7 @@ Elaboro: Isaac Fernandez Navarrete
 ## Datos
 
 | Col 1 | Col 2 |
-| :--- | :---: | ---: |
+| :--- | ---: |
 | Fuente | "descripcion"  |
 
 
